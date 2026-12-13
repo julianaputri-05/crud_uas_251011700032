@@ -26,6 +26,14 @@ Route::middleware('guest')->group(function () {
 
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout')->middleware('auth');
 
+Route::get('/storage/{path}', function ($path) {
+    $file = storage_path('app/public/' . $path);
+    if (!file_exists($file)) {
+        abort(404);
+    }
+    return response()->file($file);
+})->where('path', '.*');
+
 // Backend admin (wajib login)
 Route::middleware('auth')->prefix('admin')->name('admin.')->group(function () {
     Route::get('/', [MenuController::class, 'dashboard'])->name('dashboard');

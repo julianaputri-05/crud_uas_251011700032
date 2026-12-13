@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A206F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7A4FC9;stop-opacity:1" />
+    </linearGradient>
+    <pattern id="batik" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="40" cy="40" r="28" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.25"/>
+      <circle cx="40" cy="40" r="14" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.2"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.15"/>
+      <circle cx="80" cy="0" r="28" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.15"/>
+      <circle cx="0" cy="80" r="28" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.15"/>
+      <circle cx="80" cy="80" r="28" fill="none" stroke="#D6C6F5" stroke-width="0.8" opacity="0.15"/>
+      <path d="M40 12 L48 40 L40 68 L32 40 Z" fill="#D6C6F5" opacity="0.07"/>
+    </pattern>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#batik)"/>
+  <ellipse cx="620" cy="120" rx="220" ry="220" fill="#D6C6F5" opacity="0.07"/>
+  <ellipse cx="100" cy="520" rx="180" ry="180" fill="#D6C6F5" opacity="0.07"/>
+  <g filter="url(#shadow)">
+    <circle cx="400" cy="250" r="110" fill="none" stroke="#D6C6F5" stroke-width="2" opacity="0.5"/>
+    <circle cx="400" cy="250" r="96" fill="#4A206F" opacity="0.35" stroke="#D6C6F5" stroke-width="1"/>
+    <text x="400" y="275" font-family="Georgia, 'Times New Roman', serif" font-size="100" fill="#D6C6F5" text-anchor="middle" opacity="0.95">P</text>
+  </g>
+  <text x="400" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#FAF8FF" text-anchor="middle" font-weight="bold">Pepes Ikan Mas</text>
+  <rect x="300" y="445" rx="18" ry="18" width="200" height="36" fill="#D6C6F5" opacity="0.25"/>
+  <text x="400" y="469" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#D6C6F5" text-anchor="middle" letter-spacing="2">Lauk Pauk</text>
+  <text x="400" y="560" font-family="Georgia, serif" font-size="20" fill="#D6C6F5" text-anchor="middle" opacity="0.5" letter-spacing="6">SAUNG LEMBAYUNG</text>
+  <line x1="260" y1="545" x2="330" y2="545" stroke="#D6C6F5" stroke-width="1" opacity="0.35"/>
+  <line x1="470" y1="545" x2="540" y2="545" stroke="#D6C6F5" stroke-width="1" opacity="0.35"/>
+</svg>
