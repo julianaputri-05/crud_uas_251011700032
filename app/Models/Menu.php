@@ -4,7 +4,6 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Storage;
 
 class Menu extends Model
 {
@@ -48,8 +47,8 @@ class Menu extends Model
     // URL gambar dengan fallback SVG placeholder lokal
     public function getGambarUrlAttribute(): string
     {
-        if ($this->gambar && Storage::disk('public')->exists($this->gambar)) {
-            return asset('storage/' . $this->gambar);
+        if ($this->gambar && file_exists(storage_path('app/public/' . $this->gambar))) {
+            return url('/storage/' . $this->gambar);
         }
 
         // Fallback ke foto suasana bawaan

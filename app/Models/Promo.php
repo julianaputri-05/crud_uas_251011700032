@@ -4,7 +4,6 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 class Promo extends Model
@@ -40,8 +39,8 @@ class Promo extends Model
         if (Str::startsWith($path, ['http://', 'https://', '/'])) {
             return $path;
         }
-        if (Storage::disk('public')->exists($path)) {
-            return asset('storage/' . $path);
+        if (file_exists(storage_path('app/public/' . $path))) {
+            return url('/storage/' . $path);
         }
         return asset('images/suasana.jpeg');
     }

@@ -27,10 +27,13 @@ Route::middleware('guest')->group(function () {
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout')->middleware('auth');
 
 Route::get('/storage/{path}', function ($path) {
-    $file = storage_path('app/public/' . $path);
-    if (!file_exists($file)) {
+    $base = realpath(storage_path('app/public'));
+    $file = realpath(storage_path('app/public/' . $path));
+
+    if (!$base || !$file || !is_file($file) || !str_starts_with($file, $base . DIRECTORY_SEPARATOR)) {
         abort(404);
     }
+
     return response()->file($file);
 })->where('path', '.*');
 
